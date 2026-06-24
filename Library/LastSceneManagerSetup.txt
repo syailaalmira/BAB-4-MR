@@ -1,0 +1,13 @@
+sceneSetups:
+- path: Assets/MRTK/Examples/Demos/Solvers/Scenes/FollowSolverExample.unity
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0
+- path: Assets/MRTK/Examples/Demos/Solvers/Scenes/SolverExamples.unity
+  isLoaded: 1
+  isActive: 0
+  isSubScene: 0
+- path: Assets/MRTK/Examples/Demos/Solvers/Scenes/SurfaceMagnetismSpatialAwarenessExample.unity
+  isLoaded: 1
+  isActive: 0
+  isSubScene: 0
